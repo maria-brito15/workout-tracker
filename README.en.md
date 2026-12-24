@@ -79,4 +79,4 @@ Apache 2.0. See the [LICENSE](LICENSE) file. If you use or modify the code, plea
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)
