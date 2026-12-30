@@ -831,3 +831,14 @@ body.light-theme .rest-custom-row input { border-color: #fff; background: #000; 
   .timer-container { width: 200px; height: 200px; }
   .timer-display { font-size: 44px; }
 }
+
+/* ─── Support (Ko-fi) ─────────────────────────────────────────────────── */
+.support-card { margin-top: 40px; padding: 24px 16px; border: 1px solid #000000; text-align: center; }
+.support-card h2, .support-card h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; }
+.support-card p { margin: 0 0 16px; font-size: 14px; }
+.support-card .support-btn { display: inline-block; padding: 12px 20px; background: #000000; color: #ffffff; font-size: 14px; font-weight: 500; text-decoration: none; }
+.support-card .support-btn:hover { background: #333333; text-decoration: none; }
+.support-card .support-btn:focus-visible { outline: 2px solid #0066ff; outline-offset: 3px; }
+body.light-theme .support-card { border-color: #ffffff; }
+body.light-theme .support-card .support-btn { background: #ffffff; color: #000000; }
+body.light-theme .support-card .support-btn:hover { background: #e5e5e5; }
