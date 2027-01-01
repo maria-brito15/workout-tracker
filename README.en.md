@@ -77,6 +77,6 @@ Apache 2.0. See the [LICENSE](LICENSE) file. If you use or modify the code, plea
 
 ---
 
-Developed by [Maria Brito](https://dudabrito.netlify.app/)
+Developed by [Duda P. Brito](https://dudabrito.netlify.app/)
 
 If this tool helped you, [buy me a coffee on Ko-fi](https://ko-fi.com/dudapbrt) ☕
