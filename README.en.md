@@ -9,8 +9,6 @@ A web app for logging strength training: free, with no account and no data colle
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white)
 
-**Demo:** https://minimalistic-workout-tracker.netlify.app
-
 ![App preview](assets/preview.jpg)
 
 ## Features
@@ -35,7 +33,7 @@ A web app for logging strength training: free, with no account and no data colle
 
 ## Getting started
 
-Use the [online version](https://minimalistic-workout-tracker.netlify.app) or run it locally:
+Run it locally:
 
 ```bash
 git clone https://github.com/maria-brito15/workout-tracker.git

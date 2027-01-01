@@ -9,8 +9,6 @@ Aplicativo web para registrar treinos de musculação, gratuito, sem conta e sem
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white)
 
-**Demo:** https://minimalistic-workout-tracker.netlify.app
-
 ![Prévia do aplicativo](assets/preview.jpg)
 
 ## Funcionalidades
@@ -35,7 +33,7 @@ Aplicativo web para registrar treinos de musculação, gratuito, sem conta e sem
 
 ## Como executar
 
-Use a [versão online](https://minimalistic-workout-tracker.netlify.app) ou rode localmente:
+Rode localmente:
 
 ```bash
 git clone https://github.com/maria-brito15/workout-tracker.git
